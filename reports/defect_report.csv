@@ -1,0 +1,5 @@
+Defect ID,Requirement,Test,Expected,Actual,Severity,Status
+D-01,REQ-02,test_edge_exactly_60_minutes,Exactly 60 minutes is charged as 1 hour,Calculated as 2 hours,Medium,Open
+D-02,REQ-06,test_edge_debt_exactly_100000_is_rejected,"Debt of 100,000 is rejected",Vehicle was accepted,High,Open
+D-03,REQ-09,test_edge_duplicate_check_in_does_not_change_occupied,Occupied count remains unchanged,Occupied count increased from 1 to 2,High,Open
+D-04,REQ-12,test_positive_lost_ticket_updates_revenue,"Revenue includes the 50,000 lost-ticket surcharge",Revenue did not include the surcharge,Medium,Open

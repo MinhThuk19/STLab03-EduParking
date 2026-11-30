@@ -1,0 +1,12 @@
+.........................................................F.              [100%]
+=================================== FAILURES ===================================
+_____________ TestReq12.test_positive_lost_ticket_updates_revenue ______________
+test_parking.py:437: in test_positive_lost_ticket_updates_revenue
+    assert self.lot.revenue == 70_000
+E   assert 20000 == 70000
+E    +  where 20000 = <parking_app.ParkingLot object at 0x7c8fff7a0910>.revenue
+E    +    where <parking_app.ParkingLot object at 0x7c8fff7a0910> = <test_parking.TestReq12 object at 0x7c9015d1a490>.lot
+=========================== short test summary info ============================
+FAILED test_parking.py::TestReq12::test_positive_lost_ticket_updates_revenue
+1 failed, 58 passed in 1.19s
+

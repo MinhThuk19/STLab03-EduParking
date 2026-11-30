@@ -1,0 +1,10 @@
+...........................................F...............              [100%]
+=================================== FAILURES ===================================
+_____________ TestReq06.test_edge_debt_exactly_100000_is_rejected ______________
+test_parking.py:242: in test_edge_debt_exactly_100000_is_rejected
+    assert result is False
+E   assert True is False
+=========================== short test summary info ============================
+FAILED test_parking.py::TestReq06::test_edge_debt_exactly_100000_is_rejected
+1 failed, 58 passed in 1.35s
+

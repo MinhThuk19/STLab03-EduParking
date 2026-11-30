@@ -1,0 +1,12 @@
+..................................................F........              [100%]
+=================================== FAILURES ===================================
+_______ TestReq09.test_edge_duplicate_check_in_does_not_change_occupied ________
+test_parking.py:329: in test_edge_duplicate_check_in_does_not_change_occupied
+    assert self.lot.occupied == before_occupied
+E   assert 2 == 1
+E    +  where 2 = <parking_app.ParkingLot object at 0x7ec56e89e970>.occupied
+E    +    where <parking_app.ParkingLot object at 0x7ec56e89e970> = <test_parking.TestReq09 object at 0x7ec584c2dd10>.lot
+=========================== short test summary info ============================
+FAILED test_parking.py::TestReq09::test_edge_duplicate_check_in_does_not_change_occupied
+1 failed, 58 passed in 1.42s
+

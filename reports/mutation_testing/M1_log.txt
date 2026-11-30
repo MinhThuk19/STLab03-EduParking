@@ -1,0 +1,20 @@
+...........FFF.............................................              [100%]
+=================================== FAILURES ===================================
+_________________ TestReq02.test_positive_round_up_hours[61-2] _________________
+test_parking.py:62: in test_positive_round_up_hours
+    assert result == expected
+E   assert 1 == 2
+________________ TestReq02.test_positive_round_up_hours[119-2] _________________
+test_parking.py:62: in test_positive_round_up_hours
+    assert result == expected
+E   assert 1 == 2
+________________ TestReq02.test_positive_round_up_hours[121-3] _________________
+test_parking.py:62: in test_positive_round_up_hours
+    assert result == expected
+E   assert 2 == 3
+=========================== short test summary info ============================
+FAILED test_parking.py::TestReq02::test_positive_round_up_hours[61-2] - asser...
+FAILED test_parking.py::TestReq02::test_positive_round_up_hours[119-2] - asse...
+FAILED test_parking.py::TestReq02::test_positive_round_up_hours[121-3] - asse...
+3 failed, 56 passed in 1.26s
+

@@ -1,0 +1,5 @@
+Mutant ID,Description,Result,Exit Code
+M1,Round parking hours down instead of up,KILLED,1
+M2,Allow debt equal to the debt limit,KILLED,1
+M3,Increase occupied before duplicate check,KILLED,1
+M4,Exclude lost-ticket surcharge from revenue,KILLED,1
